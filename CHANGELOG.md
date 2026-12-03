@@ -55,6 +55,16 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2026-12-03 - Bestpresso v0.1.32-patch005, DYE2 v0.1.44
+
+### Upstream DYE2 v0.1.43 to v0.1.44
+
+- Lower batch weightRemaining by the dose when a shot is saved
+- Calendar-day shot labels; no 0 dips on weight flow
+- "Shot" heading for older shots; dev day counts
+- Fix Same Beans toggle so it can turn off from a filtered view
+- Type to filter the shot search dropdowns
+
 ## 2026-11-25 - Bestpresso v0.1.32-patch005, DYE2 v0.1.43
 
 ### Upstream DYE2 v0.1.42 to v0.1.43
