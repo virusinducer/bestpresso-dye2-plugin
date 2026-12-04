@@ -55,6 +55,20 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2026-12-04 - Bestpresso v0.1.32-patch005, DYE2 v0.1.45
+
+### Upstream DYE2 v0.1.44 to v0.1.45
+
+- Show loaded coffee and grinder on Streamline main page
+- Live preview of each main-page location
+- Choose and order the info row's items
+- Store only the context a recipe apply may write
+- Preview drawn in Streamline's main-page style
+- Drop the fullscreen button from the preview header
+- Stop the preview's right edge clipping
+- Info row in the stock row's layout; one-line header button
+- Header button shows coffee over grinder
+
 ## 2026-12-03 - Bestpresso v0.1.32-patch005, DYE2 v0.1.44
 
 ### Upstream DYE2 v0.1.43 to v0.1.44
