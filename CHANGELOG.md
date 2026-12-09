@@ -56,6 +56,19 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2026-12-09 - Bestpresso v0.1.32-patch005, DYE2 v0.1.46
+
+### Upstream DYE2 v0.1.45 to v0.1.46
+
+- Tap the Last Shot beans or grinder to open its picker
+- Tap the coffee or grinder name on Streamline's main page
+- Tap the names in the info row too
+- Reach the keyboard in one tap on the name fields
+- One name combo for barista and drinker, opened from cache
+- Tap anywhere to close a name combo's list
+- Stop the permanent ` *` on every recipe pill
+- Review fixes for the name combo and the selection star
+
 ## 2026-12-04 - Bestpresso v0.1.32-patch005, DYE2 v0.1.45
 
 ### Upstream DYE2 v0.1.44 to v0.1.45
