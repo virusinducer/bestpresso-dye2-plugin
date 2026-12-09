@@ -21,6 +21,7 @@
       --dye-surface:     rgba(255,255,255,.05);
       --dye-border:      rgba(255,255,255,.10);
     }
+    .nc-label { color: var(--dye-label); }
     html { background:
       radial-gradient(circle at 16% 16%, #060707 0, #141414 22%, transparent 50%),
       linear-gradient(124deg, #181818 36%, #4d4038 100%) fixed !important; }

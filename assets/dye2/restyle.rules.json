@@ -583,12 +583,14 @@
  {
   "file": "dye2-plugin/src/pages/dashboard.ts",
   "find": "              <span class=\"font-bold text-[24px] text-[var(--mimoja-blue)]\">Barista</span>",
-  "replace": "              <span class=\"font-bold text-[24px] text-[var(--dye-label)]\">Barista</span>"
+  "replace": "              <span class=\"font-bold text-[24px] text-[var(--dye-label)]\">Barista</span>",
+  "skip_if_absent": true
  },
  {
   "file": "dye2-plugin/src/pages/dashboard.ts",
   "find": "              <span class=\"font-bold text-[24px] text-[var(--mimoja-blue)]\">Drinker</span>",
-  "replace": "              <span class=\"font-bold text-[24px] text-[var(--dye-label)]\">Drinker</span>"
+  "replace": "              <span class=\"font-bold text-[24px] text-[var(--dye-label)]\">Drinker</span>",
+  "skip_if_absent": true
  },
  {
   "file": "dye2-plugin/src/pages/dashboard.ts",
@@ -675,7 +677,8 @@
   "file": "dye2-plugin/src/pages/edit-shot.ts",
   "find": "  input.style.cssText = 'width:100%;font:inherit;border:1px solid var(--mimoja-blue);border-radius:8px;background:#fff;color:inherit;outline:none;padding:4px 8px';",
   "replace": "  input.style.cssText = 'width:100%;font:inherit;border:1px solid var(--mimoja-blue);border-radius:8px;background:var(--dye-field);color:inherit;outline:none;padding:4px 8px';",
-  "find_themed": "  input.style.cssText = 'width:100%;font:inherit;border:1px solid var(--mimoja-blue);border-radius:8px;background:var(--input-bg);color:inherit;outline:none;padding:4px 8px';"
+  "find_themed": "  input.style.cssText = 'width:100%;font:inherit;border:1px solid var(--mimoja-blue);border-radius:8px;background:var(--input-bg);color:inherit;outline:none;padding:4px 8px';",
+  "skip_if_absent": true
  },
  {
   "file": "dye2-plugin/src/pages/auto-favs.ts",

@@ -11,6 +11,7 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 ## Fork changes
 
 ### Unreleased
+- Plugin build: DYE2 v0.1.46 replaced the dashboard's hand-written Barista/Drinker fields and the Edit Shot inline name input with the shared name-combo component, which broke the automated build (restyle rules 95, 96 and 111). Those rules now skip when their anchor is gone, and the name-combo label takes the fork's label colour (`.nc-label` in bp-look.css).
 - Plugin build: DYE2 v0.1.43 moved text on accent fills to an --on-accent colour, reworked the dashboard +/- buttons and changed the page script block, which broke the automated build. The restyle patch puts the fixed white back before applying its rules, with new anchors for the rest.
 - Plugin build: DYE2 v0.1.42 removed its baskets.ts page (merged into equipment.ts), which broke the automated build. Restyle rules for baskets.ts are now skipped when the file is gone, and the restyle patch no longer crashes on a missing file.
 - Plugin: DiFluid R2 on the Edit Shot page. Find R2 scans, connects and confirms the refractometer; Read R2 measures and fills TDS and EY (EY = TDS x drink / dose) on the shot being edited. Readings at or below 0 are rejected and shown in red; R2 errors (no liquid, out of range) and disconnects are reported on the status line. Needs the R2 connected in Decaid (native driver or the difluid-r2 plugin). Remove by deleting patches/dye2/07-r2-tds.mjs.
