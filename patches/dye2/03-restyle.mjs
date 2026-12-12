@@ -50,9 +50,13 @@ export function apply({ root, repoRoot }) {
     else replaceOnce(file, find, replace, `restyle rule ${i} (${rule.file})`)
   }
   if (themed) {
+    // DYE2 v0.1.48 added Decaid's own theme as a further fallback, so accept either line.
+    const themeFile = join(src, 'utils', 'theme.ts')
+    const has = (f, text) => readFileSync(f, 'utf8').includes(text)
+    const themeLine = "    theme: param || remote || decaid || cached || 'light',"
     replaceOnce(
-      join(src, 'utils', 'theme.ts'),
-      "    theme: param || remote || cached || 'light',",
+      themeFile,
+      has(themeFile, themeLine) ? themeLine : "    theme: param || remote || cached || 'light',",
       "    theme: 'light', // dark mode switched off in this fork",
       'upstream dark mode off',
     )
