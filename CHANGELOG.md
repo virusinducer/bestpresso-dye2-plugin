@@ -56,6 +56,18 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2026-12-12 - Bestpresso v0.1.32-patch005, DYE2 v0.1.48
+
+### Upstream DYE2 v0.1.46 to v0.1.48
+
+- Setting to turn off the shot weight decrement
+- Types(host): declare storage protocol 2
+- Types(host): reject a v2 storage command with no requestId
+- Types: reference vite/client for the echarts ?raw import
+- Archive/unarchive from the bean editor, archived listed dimmed in picker
+- Favourite confirm and edit from Streamline, immediate Clear, blank recipe guard
+- Recipe from shot keeps bean and machine settings, keyboard-safe popups, live dashboard
+
 ## 2026-12-09 - Bestpresso v0.1.32-patch005, DYE2 v0.1.46
 
 ### Upstream DYE2 v0.1.45 to v0.1.46
