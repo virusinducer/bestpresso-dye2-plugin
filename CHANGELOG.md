@@ -11,6 +11,9 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 ## Fork changes
 
 ### Unreleased
+- Skin: settings are now also kept in Decaid's key-value store (`bestpresso-dye`/`settings`) and restored at startup, so they survive the skin's address changing. Before, screensaver brightness could fall back to 7% and the saved screen brightness was lost.
+- Skin: an awake machine no longer stays at screensaver brightness after a lost connection, a reload or a failed write.
+- Skin and plugin: removed the OLED look (black and yellow) and the Look setting.
 - Plugin build: DYE2 v0.1.46 replaced the dashboard's hand-written Barista/Drinker fields and the Edit Shot inline name input with the shared name-combo component, which broke the automated build (restyle rules 95, 96 and 111). Those rules now skip when their anchor is gone, and the name-combo label takes the fork's label colour (`.nc-label` in bp-look.css).
 - Plugin build: DYE2 v0.1.43 moved text on accent fills to an --on-accent colour, reworked the dashboard +/- buttons and changed the page script block, which broke the automated build. The restyle patch puts the fixed white back before applying its rules, with new anchors for the rest.
 - Plugin build: DYE2 v0.1.42 removed its baskets.ts page (merged into equipment.ts), which broke the automated build. Restyle rules for baskets.ts are now skipped when the file is gone, and the restyle patch no longer crashes on a missing file.
