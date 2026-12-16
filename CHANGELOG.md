@@ -59,6 +59,14 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2026-12-16 - Bestpresso v0.1.32-patch005, DYE2 v0.1.49
+
+### Upstream DYE2 v0.1.48 to v0.1.49
+
+- Shot export via share page, roaster-first bean pick, use sorts, shot editor search
+- Pin saves on tap; SAVE TO RECIPE only makes the recipe
+- No on a recent takes it off the strip; clear stale edit-shot picker flag
+
 ## 2026-12-12 - Bestpresso v0.1.32-patch005, DYE2 v0.1.48
 
 ### Upstream DYE2 v0.1.46 to v0.1.48
