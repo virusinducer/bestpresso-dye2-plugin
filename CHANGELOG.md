@@ -59,6 +59,12 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2026-12-17 - Bestpresso v0.1.32-patch005, DYE2 v0.1.50
+
+### Upstream DYE2 v0.1.49 to v0.1.50
+
+- Handle Decaid shotsImported; rescan recents after imports
+
 ## 2026-12-16 - Bestpresso v0.1.32-patch005, DYE2 v0.1.49
 
 ### Upstream DYE2 v0.1.48 to v0.1.49
