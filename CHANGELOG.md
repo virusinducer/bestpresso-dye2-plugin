@@ -59,6 +59,30 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2026-12-21 - Bestpresso v0.1.32-patch008, DYE2 v0.1.55
+
+### Upstream Bestpresso v0.1.32-patch006 to v0.1.32-patch008
+
+**Patch 007 — Navigation, scale controls and sleep timing**
+
+- Profiles, Insights, History and Settings now share a header. The Back button names the page you’ll return to.
+- Tap the latest brew on Home to open Last shot. From there, All shots opens your full saved history.
+- When you return from a shot, History keeps your search, filters and scroll position.
+- The machine status pill stays on Home. Other pages use that space for titles and actions.
+- On a connected compact scale card, tap the weight to tare and the header to expand. Tapping a zero or locked reading no longer opens the card.
+- With presence tracking enabled in Decaid, using Bestpresso while the machine is awake resets the sleep timer. Sleep and blackout gestures keep their existing behavior.
+
+**Patch 008 — Scale search**
+
+- If a search finds no available scales, you stay on Home and can tap Search again. The scale picker also closes if fewer than two choices remain.
+- Fixed a case where two generic BlackCoffee entries could appear even with no scale nearby. If you use multiple BlackCoffee scales and have no preferred scale, you can still connect through Settings → Devices.
+
+### Upstream DYE2 v0.1.52 to v0.1.55
+
+- Open in a frame over the Streamline dashboard
+- No stray dash beside the stars when a shot has no barista or drinker
+- Dashboard returns filled in, search closes on outside tap or Enter
+
 ## 2026-12-21 - Bestpresso v0.1.32-patch006, DYE2 v0.1.52
 
 ### Upstream Bestpresso v0.1.32-patch005 to v0.1.32-patch006
