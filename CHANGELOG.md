@@ -59,6 +59,20 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2026-12-21 - Bestpresso v0.1.32-patch006, DYE2 v0.1.52
+
+### Upstream Bestpresso v0.1.32-patch005 to v0.1.32-patch006
+
+**Patch 006 — GPLv3 license file**
+
+- Added the complete GPLv3 license to the repository and the skin ZIP. The README now links to the license file.
+- The app works the same as in Patch 005.
+
+### Upstream DYE2 v0.1.51 to v0.1.52
+
+- Add GPL-3.0 licence
+- Quarter-star shot ratings by sliding or typing
+
 ## 2026-12-17 - Bestpresso v0.1.32-patch005, DYE2 v0.1.51
 
 ### Upstream DYE2 v0.1.50 to v0.1.51
