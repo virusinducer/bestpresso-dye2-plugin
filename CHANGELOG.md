@@ -11,6 +11,7 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 ## Fork changes
 
 ### Unreleased
+- Plugin, iPhone landscape: the bottom bar under Next Shot Planning now has the same brown look as the bar on the left instead of near-black.
 - Skin: settings are now also kept in Decaid's key-value store (`bestpresso-dye`/`settings`) and restored at startup, so they survive the skin's address changing. Before, screensaver brightness could fall back to 7% and the saved screen brightness was lost.
 - Skin: an awake machine no longer stays at screensaver brightness after a lost connection, a reload or a failed write.
 - Skin and plugin: removed the OLED look (black and yellow) and the Look setting.
