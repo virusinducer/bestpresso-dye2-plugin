@@ -11,6 +11,7 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 ## Fork changes
 
 ### Unreleased
+- Skin: the favorites show right after a start or a return from DYE2. Upstream waited for the machine settings, which are read over Bluetooth and took 5 to 14 seconds on a Teclast; they now load in the background. The last cards are remembered, so the sample profiles no longer show first.
 - Skin: cleaning profiles are selected like any other profile: the cup loads one, the home card shows it and the menu closes. Before, the card kept showing the coffee profile while the machine held the cleaning profile, which stayed loaded when the menu was left any other way than with Close. The coffee profile returns after a finished cleaning. Its card leaves the carousel as soon as another profile is chosen, so a cleaning always starts from the menu. Exact copies are listed once.
 - Skin: the loaded profile is always on a card, also when it is no favorite and was chosen in DYE2 or on another device.
 - Skin: new Lite mode switch (Settings > App experience) for slow tablets: flat colours, no shadows, blur or animations, and nothing drawn while a card is dragged. Off by default and always dark. Remove by deleting patches/bestpresso/10-lite-mode.mjs.
