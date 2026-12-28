@@ -1,0 +1,46 @@
+/* Lite mode, copied into the fork by patches/bestpresso/10-lite-mode.mjs.
+   Everything is scoped to data-lite, so nothing here applies while the switch is off. */
+
+:root[data-lite]{--lite-bg:#1b1a19;--lite-panel:#2a2625;--lite-line:#3a3533;--lite-water:#478cca;--lite-btn:#4a4643;--lite-btnline:0;--lite-pill:#23382d;--lite-accent:#53d68e;--lite-near:#212725;--lite-nearline:#33403a;--lite-far:#1e2221;--lite-farline:#2a302e;--lite-active:#1f4a3a;--lite-activeline:1px solid #53d68e;--lite-neartext:#aab5b0;--lite-chip:#23382d;--lite-chipline:#355a46;--lite-tag:#3a3533;--lite-tagtext:#d8d4d1;--lite-toggle:#365340;--metric-label-color:#a39d99}
+:root[data-lite] .brew-metrics .metric__reading,:root[data-lite] .utility-card--scale .metric__reading{font-weight:300!important}
+
+/* Nothing that needs blurring, blending or moving, on every screen. Loading and warning signals keep moving. */
+/* The profile editor waits for its own transitions to finish, so those (.pb-) stay. */
+:root[data-lite] #root :not([class*="pb-"]),:root[data-lite] #root *::before,:root[data-lite] #root *::after { transition:none!important }
+:root[data-lite] #root *,:root[data-lite] #root *::before,:root[data-lite] #root *::after { box-shadow:none!important; text-shadow:none!important; -webkit-backdrop-filter:none!important; backdrop-filter:none!important; will-change:auto!important }
+:root[data-lite] #root *:not(.live-brew-stage__loader,.control-button--pending,.scale-tare-control__icon,.reservoir-meter__level),:root[data-lite] #root *::before,:root[data-lite] #root *::after { animation:none!important }
+
+/* Home */
+:root[data-lite] .brew-panel::before{background:var(--lite-panel)!important;border:1px solid var(--lite-line)!important}
+:root[data-lite] .app-shell,:root[data-lite] body,:root[data-lite] html{background:var(--lite-bg)!important}
+:root[data-lite] .app-shell .utility-card,:root[data-lite] .app-shell .drink-card,:root[data-lite] .reservoir-meter,:root[data-lite] .ins-home-entry .ins-entry-card{background:var(--lite-panel)!important;border:1px solid var(--lite-line)!important}
+:root[data-lite] .reservoir-meter__level{background:var(--lite-water)!important}
+:root[data-lite] .utility-layout-toggle,:root[data-lite] .topbar nav>.control-button,:root[data-lite] .topbar nav .bp-dye2-btn{background:var(--lite-btn)!important;border:var(--lite-btnline)!important}
+:root[data-lite] .status-pill{background:var(--lite-pill)!important;border:2px solid var(--lite-accent)!important;color:var(--lite-accent)!important}
+:root[data-lite] .status-pill::before,:root[data-lite] .status-pill::after{content:none!important}
+:root[data-lite] .profile-card::before,:root[data-lite] .profile-card::after{content:none!important}
+:root[data-lite] .profile-card.profile-card--free{opacity:1!important}
+:root[data-lite] .profile-card--hidden{visibility:hidden}
+:root[data-lite] .profile-card.profile-card--left,:root[data-lite] .profile-card.profile-card--right{background:var(--lite-near)!important;border:1px solid var(--lite-nearline)!important}
+:root[data-lite] .profile-card.profile-card--far-left,:root[data-lite] .profile-card.profile-card--far-right{background:var(--lite-far)!important;border:1px solid var(--lite-farline)!important}
+:root[data-lite] .profile-card.profile-card--active{background:var(--lite-active)!important;border:var(--lite-activeline)!important;color:#fff!important}
+:root[data-lite] .profile-card--left h1,:root[data-lite] .profile-card--right h1{width:calc(var(--profile-active-width)*.46)!important;color:var(--lite-neartext)!important;opacity:1!important;font-weight:500}
+:root[data-lite] .profile-card--right h1{left:auto!important;right:20px!important;transform-origin:right top!important}
+:root[data-lite] .profile-card--left .profile-card__chart,:root[data-lite] .profile-card--right .profile-card__chart{display:none}
+:root[data-lite] .manage-profiles{background:var(--lite-chip)!important;border:1px solid var(--lite-chipline)!important;color:var(--lite-accent)!important}
+:root[data-lite] .metric__edit-indicator{background:var(--lite-chip)!important;color:var(--lite-accent)!important}
+:root[data-lite] .metric__subtext--pill,:root[data-lite] .ins-entry-recipe{background:var(--lite-tag)!important;color:var(--lite-tagtext)!important;opacity:1!important}
+:root[data-lite] .drink-card__toggle{background:var(--lite-toggle)!important}
+:root[data-lite] .brew-metrics .metric__subtext--pill{color:var(--lite-tagtext)!important;font-weight:500!important;font-size:11.5px!important}
+:root[data-lite] .brew-metrics .metric__label{color:var(--metric-label-color)!important;opacity:1!important}
+
+/* Every other full screen: one flat background instead of the page-sized gradients. */
+:root[data-lite] .app-shell,
+:root[data-lite] .history-browser-screen,
+:root[data-lite] .live-brew-screen,
+:root[data-lite] .profile-builder-screen--figma-flow,
+:root[data-lite] .profile-builder-screen--monitor-layout,
+:root[data-lite] .profile-builder-screen.pb-screen,
+:root[data-lite] .settings-screen,
+:root[data-lite] .sleep-screen,
+:root[data-lite] .value-adjuster{background:var(--lite-bg)!important}

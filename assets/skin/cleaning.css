@@ -1,0 +1,14 @@
+/* Cleaning menu, copied into the fork by patches/bestpresso/09-cleaning-select.mjs.
+   No fixed sizes: columns follow the width of the menu, rows follow their content, and the menu scrolls if a
+   screen is too small. */
+.cleaning-picker .cleaning-picker__profiles { grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5rem),1fr)); grid-auto-rows:max-content; }
+.cleaning-picker-overlay.cleaning-picker-overlay { grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(0,1fr); }
+.cleaning-picker-overlay .cleaning-picker { max-width:100%; max-height:100%; }
+.cleaning-picker .cleaning-picker-card { height:auto; gap:.7em; padding:1.25em; justify-content:space-between; }
+.cleaning-picker .cleaning-picker-card strong { display:block; overflow:visible; }
+.cleaning-picker .cleaning-picker-card small { display:block; margin-top:.25em; font-size:.82em; line-height:1.3; font-weight:400; opacity:.75; }
+.cleaning-picker .cleaning-picker-card__select { flex:none; max-width:100%; display:inline-flex; align-items:center; gap:.6em; margin-top:.4em; padding:.7em 1.2em; border:1px solid #3dc078; border-radius:99em; color:#53d68e; background:rgba(61,192,120,.14); font-size:.95rem; line-height:1.2; font-weight:600; }
+.cleaning-picker .cleaning-picker-card__select img { width:1.35em; height:auto; flex:none; }
+.cleaning-picker .cleaning-picker-card:disabled:not(.cleaning-picker-card--loading) { opacity:.4; }
+.cleaning-picker .cleaning-picker-card--loading { border-color:#3dc078; }
+.cleaning-picker .cleaning-picker-card:active:not(:disabled) .cleaning-picker-card__select { background:rgba(61,192,120,.35); }

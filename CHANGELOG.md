@@ -11,6 +11,12 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 ## Fork changes
 
 ### Unreleased
+- Skin: cleaning profiles are selected like any other profile: the cup loads one, the home card shows it and the menu closes. Before, the card kept showing the coffee profile while the machine held the cleaning profile, which stayed loaded when the menu was left any other way than with Close. The coffee profile returns after a finished cleaning. Its card leaves the carousel as soon as another profile is chosen, so a cleaning always starts from the menu. Exact copies are listed once.
+- Skin: the loaded profile is always on a card, also when it is no favorite and was chosen in DYE2 or on another device.
+- Skin: new Lite mode switch (Settings > App experience) for slow tablets: flat colours, no shadows, blur or animations, and nothing drawn while a card is dragged. Off by default and always dark. Remove by deleting patches/bestpresso/10-lite-mode.mjs.
+- Skin: a swipe always moves one profile, however long or fast it is.
+- Skin: the active profile is found by its id (Decaid's profileHash), not only by its title, so profiles with the same name no longer make the carousel jump to another card.
+- Skin: the first tap on a profile card after a swipe is no longer ignored.
 - Plugin, iPhone landscape: the bottom bar under Next Shot Planning now has the same brown look as the bar on the left instead of near-black.
 - Skin: settings are now also kept in Decaid's key-value store (`bestpresso-dye`/`settings`) and restored at startup, so they survive the skin's address changing. Before, screensaver brightness could fall back to 7% and the saved screen brightness was lost.
 - Skin: an awake machine no longer stays at screensaver brightness after a lost connection, a reload or a failed write.
