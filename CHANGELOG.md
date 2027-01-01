@@ -67,6 +67,12 @@ Both are rebuilt from upstream (Bestpresso by Hendri, DYE2 by Mark Chau) and ver
 
 <!-- upstream-entries -->
 
+## 2027-01-01 - Bestpresso v0.1.32-patch008, DYE2 v0.1.56
+
+### Upstream DYE2 v0.1.55 to v0.1.56
+
+- Same Beans follows the next shot, hold to copy a grind, tap to edit a shot
+
 ## 2026-12-21 - Bestpresso v0.1.32-patch008, DYE2 v0.1.55
 
 ### Upstream Bestpresso v0.1.32-patch006 to v0.1.32-patch008
